@@ -18,11 +18,13 @@
 
 This repo hosts the code to generate [EuLearn](http://iopscience.iop.org/article/10.1088/2632-2153/ae622e) surfaces and the geometric deep learning architectures that were trained and evaluated on the [EuLearn Dataset](https://huggingface.co/datasets/appliedgeometry/EuLearn).
 
-[Database Generator](DatabaseGenerator) contains the code used to generate EuLearn surfaces from scalar fields via the Marching Cubes algorithm.
+The folder structure is as follows:
 
-[Architectures](Architectures) hosts the geometric deep learning models that perform implicit topological data analysis by learning topological invariants from geometric data.
+[**DatabaseGenerator:**](DatabaseGenerator) contains the code used to generate EuLearn surfaces from scalar fields via the Marching Cubes algorithm.
 
-The [Sampling](Sampling) folder contains the 3k-vertex point clouds sampled from the benchmark EuLearn dataset. This sampling procedure was used to train the benchmark architectures.
+[**Architectures:**](Architectures) hosts the geometric deep learning models that perform implicit topological data analysis by learning topological invariants from geometric data.
+
+[**Sampling:**](Sampling) contains the 3k-vertex point clouds sampled from the benchmark EuLearn dataset, which were used to train the benchmark architectures.
 <br><br>
 
 <p align="center">
