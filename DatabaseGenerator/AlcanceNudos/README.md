@@ -1,16 +1,16 @@
-# This is a python script that calculates the reach for the tubular neighborhood of thickened knots
+# Reach Estimator
 
-The output is one or two PLYs, the first corresponds to the 1D curve and the second to the triangulation of the resulting knot surface
+This code is used by EuLearn's **automatic** method, which estimates the reach of the manifold.
 
-If the curve has self-intersections or the reach exceeds the threshold, the second PLY is not generated
+The main script is `Inicio.py`. It outputs two PLY files consisting on the parameterized curve and the triangulated mesh of the resulting knot surface.
+
+If the curve has self-intersections or the estimated reach exceeds the threshold, the mesh PLY file is not generated.
 
 Input: 
-- Number of knots
-- Number of Lissajous knots cosine parameters
-- Triplet for the frequencies in $(x,y,z)$
-- Number of iterations
-- Number of points to form the curve
+- Number of curves.
+- Number of parameters for the parameterized curve (up to six: three frequencies and up to three phase shifts).
+- Frequency triplet $(n_x, n_y, n_z)$.
+- Number of thickening iterations.
+- Number of nodes for the curve.
 
-The triplets are read from `AlcanceInicial/Ternas/Ternas.txt`
-
-The script `AlcanceInicial/Ternas/GeneraTernas.py` generates the list of triplets `Ternas.txt` by selecting the range for $(n_x, n_y, n_z)$ to be relatively prime
+The list of frequency triplets is taken from `AlcanceInicial/Ternas/Ternas.txt`, which is created by the script `AlcanceInicial/Ternas/GeneraTernas.py` in which the integer values for the frequencies $(n_x, n_y, n_z)$ are set, which must be relatively prime in order to avoid self-intersections of the curve.
