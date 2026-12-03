@@ -48,7 +48,7 @@ If you use EuLearn in your research, please cite:
 ```
 Pablo Suárez-Serrato, Rodrigo Fritz, Víctor Mijangos, Anayanzi Martínez, Eduardo Velázquez Richards.
 «EuLearn: a 3D database for learning Euler characteristics»
-Machine Learning: Science and Technology (2026).
+Machine Learning: Science and Technology, Vol. 7, Nr. 3, 030601, (2026).
 http://iopscience.iop.org/article/10.1088/2632-2153/ae622e
 ```
 
