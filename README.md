@@ -55,10 +55,10 @@ Figure 4. EuLearn surface generated from the Lissajous singular knot (2,3,5) wit
 </div><br> -->
 
 ![Animation of an EuLearn Surface for (4,5,7, 0,0,π/2)](DatabaseGenerator/457_00pi2.gif)
+<p>Figure 3. EuLearn surfaces generated from the Lissajous singular knots (4,5,7) with φ<sub>z</sub> = π/2.</p><br><br>
+
 ![Animation of an EuLearn Surface for (2,3,5, π/2,0,0)](DatabaseGenerator/235_pi200.gif)
-<p align="center">
-  Figure 3. EuLearn surfaces generated from the Lissajous singular knots (4,5,7) with φ<sub>z</sub> = π/2 (left) and (2,3,5) with φ<sub>x</sub> = π/2 and a sinusoidal variation of frequency 6 for the tubular neighborhood radius profile (right).
-</p><br>
+<p>Figure 4. EuLearn surface generated from the Lissajous singular knot (2,3,5) with φ<sub>x</sub> = π/2 and a sinusoidal variation of frequency 6 for the tubular neighborhood radius profile.</p><br>
 
 
 ## Citation
