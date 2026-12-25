@@ -27,21 +27,37 @@ The folder structure is as follows:
 [**Sampling:**](Sampling) contains the 3k-vertex point clouds sampled from the benchmark EuLearn dataset, which were used to train the benchmark architectures.
 <br><br>
 
+
+### Lissajous Knot Deformation
+
 <p align="center">
-<img width="1200" alt="Lissajous singular knot (4,5,7) phase sweeping animation" src="DatabaseGenerator/457phase.gif"/>
+  <img width="1200" alt="Lissajous singular knot (4,5,7) phase sweeping animation" src="DatabaseGenerator/457phase.gif"/>
+  Figure 2. Continuous deformation of the Lissajous singular knot (4,5,7) induced by a sweep of the z--phase.
+</p><br>
+
+
+### Surface Construction
+
+<!-- <p align="center">
+<img width="500" alt="Animation of an EuLearn Surface for (4,5,7, 0,0,π/2)" src="DatabaseGenerator/457_00pi2.gif"/>
 </p>
 <p align="center">
-  <em>Figure 2. Continuous deformation of the Lissajous singular knot (4,5,7) induced by a sweep of the z-coordinate phase parameter.</em>
+  <em>Figure 3. EuLearn surface generated from the Lissajous singular knot (4,5,7) with phase parameter φ<sub>z</sub> = π/2.</em>
 </p>
 <br><br>
 
+<div align="center">
+<img width="500" alt="Animation of an EuLearn Surface for (2,3,5, π/2,0,0)" src="DatabaseGenerator/235_pi200.gif"/>
+
+Figure 4. EuLearn surface generated from the Lissajous singular knot (2,3,5) with phase parameter $\phi_x = \pi/2$.
+</div><br> -->
+
+![Animation of an EuLearn Surface for (4,5,7, 0,0,π/2)](DatabaseGenerator/457_00pi2.gif)
+![Animation of an EuLearn Surface for (2,3,5, π/2,0,0)](DatabaseGenerator/235_pi200.gif)
 <p align="center">
-<img width="600" alt="Animation of an EuLearn Surface for (4,5,7, 0,0,π/2)" src="DatabaseGenerator/457_00pi2.gif"/>
-</p>
-<p align="center">
-  <em>Figure 3. EuLearn surface generated from the Lissajous singular knot (4,5,7) with phase parameter φz = π/2.</em>
-</p>
-<br>
+  Figure 3. EuLearn surfaces generated from the Lissajous singular knots (4,5,7) with φ<sub>z</sub> = π/2 (left) and (2,3,5) with φ<sub>x</sub> = π/2 and a sinusoidal variation of frequency 6 for the tubular neighborhood radius profile (right).
+</p><br>
+
 
 ## Citation
 
