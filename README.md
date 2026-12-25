@@ -31,7 +31,7 @@ The surfaces are constructed via tubular neighborhoods around singular Lissajous
 
 <p align="left">
   <img width="1200" alt="Lissajous singular knot (4,5,7) phase sweeping animation" src="DatabaseGenerator/457phase.gif"/><br>
-  Figure 2. Continuous deformation of the Lissajous singular knot (4,5,7) induced by a sweep of the z–phase phase.
+  Figure 2. Continuous deformation of the Lissajous singular knot (4,5,7) induced by a sweep of the z–phase.
 </p><br>
 
 
