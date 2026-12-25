@@ -30,6 +30,8 @@ The folder structure is as follows:
 
 ### Lissajous Knot Deformation
 
+The surfaces are constructed via tubular neighborhoods around singular Lissajous knots. Sweeping the phase parameter deforms the knot continuously. This produces additional double–points at symmetric values of the phase, which ultimately yields distinct topological surfaces.
+
 <p align="center">
   <img width="1200" alt="Lissajous singular knot (4,5,7) phase sweeping animation" src="DatabaseGenerator/457phase.gif"/>
   Figure 2. Continuous deformation of the Lissajous singular knot (4,5,7) induced by a sweep of the z--phase.
@@ -74,16 +76,16 @@ You can also copy-paste the BibTex citation:
 
 ```bibtex
 @article{Suárez-Serrato_2026,
-  doi = {10.1088/2632-2153/ae622e},
-  url = {https://doi.org/10.1088/2632-2153/ae622e},
-  year = {2026},
-  month = {may},
-  publisher = {IOP Publishing},
-  volume = {7},
-  number = {3},
-  pages = {030601},
   author = {Suárez-Serrato, Pablo and Fritz, Rodrigo and Mijangos, Victor and Martínez, Anayanzi and Velazquez Richards, Eduardo},
   title = {EuLearn: a 3D database for learning Euler characteristics},
-  journal = {Machine Learning: Science and Technology}
+  journal = {Machine Learning: Science and Technology},
+  publisher = {IOP Publishing},
+  url = {https://doi.org/10.1088/2632-2153/ae622e},
+  doi = {10.1088/2632-2153/ae622e},
+  year = {2026},
+  month = {5},
+  volume = {7},
+  number = {3},
+  eid = {030601}
 }
 ```
