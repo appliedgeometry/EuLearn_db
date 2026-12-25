@@ -1,13 +1,10 @@
-<h1 align="center">EuLearn: a 3D database for learning Euler characteristics</h1>
+<h1 align="left">EuLearn: a 3D database for learning Euler characteristics</h1>
 <br>
 
-<p align="center">
-<img width="600" alt="EuLearn Sample Image" src="DatabaseGenerator/EuLearn.png"/>
-</p>
-<p align="center">
-  <em>Figure 1. Representative EuLearn surfaces spanning topological genera 0 through 10.</em>
-</p>
-<br>
+<p align="left">
+  <img width="600" alt="EuLearn Sample Image" src="DatabaseGenerator/EuLearn.png"/><br>
+  Figure 1. Representative EuLearn surfaces spanning topological genera 0 through 10.
+</p><br>
 
 [![Paper](https://img.shields.io/badge/Paper-MLST-blue)](http://iopscience.iop.org/article/10.1088/2632-2153/ae622e)
 [![Dataset](https://img.shields.io/badge/Dataset-HuggingFace-green)](https://huggingface.co/datasets/appliedgeometry/EuLearn)
@@ -32,7 +29,7 @@ The folder structure is as follows:
 
 The surfaces are constructed via tubular neighborhoods around singular Lissajous knots. Sweeping the phase parameter deforms the knot continuously. This produces additional double–points at symmetric values of the phase, which ultimately yields distinct topological surfaces.
 
-<p align="center">
+<p align="left">
   <img width="1200" alt="Lissajous singular knot (4,5,7) phase sweeping animation" src="DatabaseGenerator/457phase.gif"/>
   Figure 2. Continuous deformation of the Lissajous singular knot (4,5,7) induced by a sweep of the z--phase.
 </p><br>
