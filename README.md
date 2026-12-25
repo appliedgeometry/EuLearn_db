@@ -30,8 +30,8 @@ The folder structure is as follows:
 The surfaces are constructed via tubular neighborhoods around singular Lissajous knots. Sweeping the phase parameter deforms the knot continuously. This produces additional double–points at symmetric values of the phase, which ultimately yields distinct topological surfaces.
 
 <p align="left">
-  <img width="1200" alt="Lissajous singular knot (4,5,7) phase sweeping animation" src="DatabaseGenerator/457phase.gif"/>
-  Figure 2. Continuous deformation of the Lissajous singular knot (4,5,7) induced by a sweep of the z--phase.
+  <img width="1200" alt="Lissajous singular knot (4,5,7) phase sweeping animation" src="DatabaseGenerator/457phase.gif"/><br>
+  Figure 2. Continuous deformation of the Lissajous singular knot (4,5,7) induced by a sweep of the z–phase phase.
 </p><br>
 
 
